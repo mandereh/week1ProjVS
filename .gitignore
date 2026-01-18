@@ -1,0 +1,19 @@
+# Ignore build output
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.user
+*.vs
+# Ignore Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+# Ignore NuGet packages
+*.nupkg
+# Ignore other system files
+*.DS_Store
+Thumbs.db
